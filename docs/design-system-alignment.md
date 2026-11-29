@@ -141,7 +141,8 @@ expected and read it, rather than re-recording it reflexively.
 
 **Duplication.** The blog reimplementing something the design system now has is
 drift too, and no script will tell you. That is a judgement call, and
-[ADR-0009](./adr/0009-design-system-is-the-durable-asset.md) is where it belongs.
+[ADR-0009](https://github.com/rtkelly13/blog/blob/d4f543c/docs/adr/0009-design-system-is-the-durable-asset.md)
+(not yet merged) is where it belongs.
 
 ## Why the version numbers are typed
 
